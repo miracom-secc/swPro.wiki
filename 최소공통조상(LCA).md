@@ -1,1 +1,1 @@
-![LCA](./image/LCA.jpg)
+![LCA](https://github.com/miracom-secc/swPro/blob/master/image/LCA.jpg)
