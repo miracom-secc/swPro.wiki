@@ -1,1 +1,1 @@
-작성중
+![LCA](./image/LCA.jpg)
