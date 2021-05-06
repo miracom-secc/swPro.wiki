@@ -36,7 +36,8 @@ public class DFS_Spaning_Tree {
 			} else if (discovered[here]  < discovered[there.v]) {
 				System.out.println("Forward Edge");
 			
-			// 탐색이 종료되지 않은 상황에서 there가 here 보다 먼저 발견되었다면 there는 here의 선조(역방향 노드)
+			// 탐색이 종료되지 않은 상황에서 there가 here 보다 먼저 발견되었다면 
+                        // there는 here의 선조(역방향 노드)
 			} else if (finished[there.v] == 0) {
 				System.out.println("Backword Edge");
 			
