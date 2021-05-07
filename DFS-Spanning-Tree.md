@@ -100,7 +100,7 @@ public class DFS_Spaning_Tree2 {
 				
 				ret = Math.min(ret, subtree);
 			} else {
-				ret = Math.min(ret, discovered[here]);
+				ret = Math.min(ret, discovered[there]);
 			}
 			
 		}
