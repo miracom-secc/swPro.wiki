@@ -95,7 +95,8 @@ public class DFS_Spaning_Tree2 {
 				//이 서브트리에서 갈 수 있는 가장 높은 정점의 번호
 				int subtree = findCutVertex(there.v, false);
 				
-				//그 노드가 자기 자신 이하에 있다면 현재 위치는 절단점!
+				// 루트가 아니고 발견 노드가 자기 이하에 있다면 현재 위치는 절단점!
+                                // 더 위로 연결되어 있으면 (역방향 간선 존재) 절단점 아님
 				if (!isRoot && subtree >= discovered[here]) isCutVertex[here] = true;
 				
 				ret = Math.min(ret, subtree);
