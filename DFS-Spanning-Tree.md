@@ -1,4 +1,4 @@
-![유향그래프 간선설명](https://github.com/miracom-secc/swPro/blob/master/image/graphEdge2.jpg)
+![유향그래프간선설명](https://github.com/miracom-secc/swPro/blob/master/image/graphEdge2.png)
 
 ```
 /* 유향그래프에서의 간선종류 */
