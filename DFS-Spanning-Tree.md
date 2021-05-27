@@ -54,6 +54,11 @@ public class DFS_Spaning_Tree {
 
 }
 
+```
+
+![유향그래프간선설명](https://github.com/miracom-secc/swPro/blob/master/image/graphEdge2.png)
+
+```
 /* 무향그래프에서의 단절점, 단절선 찾기 */
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -150,5 +155,4 @@ public class DFS_Spaning_Tree2  {
             return ret;
        }
 }
-
 ```
